@@ -34,10 +34,4 @@ homepage/
 2. Open `index.html` in your web browser
 3. Or serve it using a local server for best experience
 
-## 📧 Contact
-
-For any questions or suggestions, please contact: jieun.kim@kist.re.kr
-
----
-
 © 2025 Jieun Kim. All rights reserved. 
