@@ -105,7 +105,7 @@
                                 <div class="detail-block">
                                     <h4>Model</h4>
                                     <ul class="experience-bullets">
-                                        <li>80,000 spiking neurons in seven populations, connected by excitatory and inhibitory synapses into a recurrent loop with cortical input and thalamic feedback (Brian2).</li>
+                                        <li>Open-sourced 80,000-neuron spiking network simulator in seven populations, connected by excitatory and inhibitory synapses into a recurrent loop with cortical input and thalamic feedback (Brian2), taking user-supplied brainwave features to predict the resulting network state.</li>
                                         <li>Two spiking neuron models (adaptive exponential and quadratic integrate-and-fire); subthalamic neurons are split into tonic- and burst-firing types.</li>
                                         <li>Topographic wiring into motor, associative and limbic modules; dopamine acts as a global signal that rescales excitability and synaptic strength.</li>
                                     </ul>
@@ -132,6 +132,9 @@
                             <div class="card-actions">
                                 <a href="KIST_Poster.pdf" class="btn btn-secondary btn-small" target="_blank" rel="noopener">
                                     <i class="fas fa-file-pdf"></i> SfN 2025 Poster (PDF)
+                                </a>
+                                <a href="https://github.com/techzzt/Basal-ganglia-neuron-models" class="btn btn-secondary btn-small" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> GitHub (Simulator)
                                 </a>
                             </div>
 
@@ -335,11 +338,45 @@
             <div class="container">
                 <div class="section-header">
                     <h2 class="section-title">Projects</h2>
-                    <p class="section-subtitle">Detecting AI-generated speech, and anomaly detection and predictive maintenance on industrial sensor data</p>
+                    <p class="section-subtitle">Open-source tools for trustworthy LLM prompting, AI-generated speech detection, and industrial sensor analytics</p>
                 </div>
 
                 <div class="project-pages-wrapper">
-                    <!-- Project 1: DACON Deepfake Audio Detection -->
+                    <!-- Project 1: TrustLens MCP -->
+                    <div class="project-page-card">
+                        <div class="project-header-bar opensource">
+                            <div class="project-title-area">
+                                <span class="proj-badge opensource">Open Source · GitHub</span>
+                                <h3>TrustLens MCP</h3>
+                                <p class="proj-subtext">MCP server and inline chat UI for auditing prompt constraints and hidden uncertainty in LLM answers</p>
+                            </div>
+                            <span class="proj-date-pill">Dec 2026</span>
+                        </div>
+
+                        <div class="project-content-body">
+                            <ul class="proj-bullets">
+                                <li><strong>Problem:</strong> LLM responses often drop prompt constraints silently and mask uncertainty behind a confident tone, while self-reported explanations of what mattered are unreliable.</li>
+                                <li><strong>System:</strong> built and open-sourced an MCP server, inline chat UI (MCP Apps), and <code>/trustlens</code> skill that run directly inside chat workflows.</li>
+                                <li><strong>Capabilities:</strong> automatically flags missed prompt conditions, surfaces disagreements by cross-checking other model families, and measures how much each condition actually affects the answer via ablation.</li>
+                            </ul>
+
+                            <div class="card-actions">
+                                <a href="https://github.com/techzzt/trustlens-mcp" class="btn btn-secondary btn-small" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> GitHub Repository
+                                </a>
+                            </div>
+
+                            <div class="project-tech-tags">
+                                <span class="mini-tag">MCP</span>
+                                <span class="mini-tag">TypeScript</span>
+                                <span class="mini-tag">LLM Auditing</span>
+                                <span class="mini-tag">Uncertainty &amp; Ablation</span>
+                                <span class="mini-tag">Trustworthy AI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: DACON Deepfake Audio Detection -->
                     <div class="project-page-card">
                         <div class="project-header-bar dacon">
                             <div class="project-title-area">
@@ -364,7 +401,7 @@
                         </div>
                     </div>
 
-                    <!-- Project 2: Hyundai FCEV Anomaly Detection -->
+                    <!-- Project 3: Hyundai FCEV Anomaly Detection -->
                     <div class="project-page-card">
                         <div class="project-header-bar hyundai">
                             <div class="project-title-area">
@@ -399,7 +436,7 @@
                         </div>
                     </div>
 
-                    <!-- Project 3: BisTelligence Pump RUL & Health Index -->
+                    <!-- Project 4: BisTelligence Pump RUL & Health Index -->
                     <div class="project-page-card">
                         <div class="project-header-bar bistelligence">
                             <div class="project-title-area">
@@ -537,6 +574,7 @@
                             <span class="tech-tag">PyTorch</span>
                             <span class="tech-tag">TensorFlow</span>
                             <span class="tech-tag">Brian2 (SNN Simulator)</span>
+                            <span class="tech-tag">TypeScript</span>
                             <span class="tech-tag">R</span>
                         </div>
                     </div>

@@ -1241,6 +1241,18 @@ body {
 
 .card-actions {
     margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.proj-bullets code {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.82em;
+    background: #f1f5f9;
+    color: var(--text-main);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
 }
 
 .btn.btn-small {
@@ -1249,11 +1261,13 @@ body {
     border-radius: var(--radius-sm);
 }
 
-.project-header-bar.dacon .project-title-area h3 {
+.project-header-bar.dacon .project-title-area h3,
+.project-header-bar.opensource .project-title-area h3 {
     color: var(--text-main);
 }
 
-.proj-badge.dacon {
+.proj-badge.dacon,
+.proj-badge.opensource {
     background: #eff6ff;
     color: #2563eb;
     border: 1px solid #bfdbfe;
